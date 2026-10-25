@@ -2,6 +2,44 @@
 window.WAVELETS = {
  "episodes": [
   {
+   "n": 61,
+   "confirmed": true,
+   "published": true,
+   "guest": "Otto Lancelle",
+   "role": "Psicólogo cognitivo-conductual",
+   "title": "Cómo trabaja un psicólogo cognitivo-conductual",
+   "quotes": [
+    "La medicación no enseña nada.",
+    "Es un mito eso de los opuestos atraen.",
+    "Regula las emociones, pero no enseña a regular las emociones.",
+    "El psicoanálisis directamente es, literal, para mí, el tiro al aire."
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=iIbG5mXdKGY",
+    "spotify": ""
+   },
+   "voices": [
+    {
+     "q": 0,
+     "src": "assets/voz/61-0.mp3?v=1792892536"
+    },
+    {
+     "q": 1,
+     "src": "assets/voz/61-1.mp3?v=1792892560"
+    },
+    {
+     "q": 2,
+     "src": "assets/voz/61-2.mp3?v=1792892537"
+    },
+    {
+     "q": 3,
+     "src": "assets/voz/61-3.mp3?v=1792892537"
+    }
+   ],
+   "thumb": "assets/ep/61-thumb.jpg?v=1792892561",
+   "photo": "assets/ep/61-guest.jpg?v=1792892561"
+  },
+  {
    "n": 60,
    "confirmed": true,
    "published": true,
