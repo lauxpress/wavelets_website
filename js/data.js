@@ -2,6 +2,120 @@
 window.WAVELETS = {
  "episodes": [
   {
+   "n": 64,
+   "confirmed": true,
+   "published": false,
+   "guest": "Ahylén Barrios Tisiotti",
+   "role": "Médica estética",
+   "title": "Belleza, salud y medicina estética",
+   "quotes": [
+    "La belleza sola, como tal, en realidad no comunica nada.",
+    "La belleza es lo auténtico de uno.",
+    "Yo relaciono mucho la belleza con lo sano.",
+    "Corrientes no tiene nada que envidiarle."
+   ],
+   "links": {
+    "youtube": "",
+    "spotify": ""
+   },
+   "voices": [
+    {
+     "q": 0,
+     "src": "assets/voz/64-0.mp3?v=1796765539"
+    },
+    {
+     "q": 1,
+     "src": "assets/voz/64-1.mp3?v=1796765539"
+    },
+    {
+     "q": 2,
+     "src": "assets/voz/64-2.mp3?v=1796765539"
+    },
+    {
+     "q": 3,
+     "src": "assets/voz/64-3.mp3?v=1796765540"
+    }
+   ],
+   "thumb": "assets/ep/64-thumb.jpg?v=1796765890",
+   "photo": "assets/ep/64-guest.jpg?v=1796765890"
+  },
+  {
+   "n": 63,
+   "confirmed": true,
+   "published": true,
+   "guest": "Sol Vogt",
+   "role": "Reina Nacional del Dorado",
+   "title": "Reinados, carnaval y crecer con dislexia y TDAH",
+   "quotes": [
+    "Esa noche no define tu año.",
+    "Es como un salvavidas para muchas personas.",
+    "Yo voy leyendo y voy adivinando.",
+    "La elegís todos los días."
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=10xzaAVLaN0",
+    "spotify": ""
+   },
+   "voices": [
+    {
+     "q": 0,
+     "src": "assets/voz/63-0.mp3?v=1796765864"
+    },
+    {
+     "q": 1,
+     "src": "assets/voz/63-1.mp3?v=1796765889"
+    },
+    {
+     "q": 2,
+     "src": "assets/voz/63-2.mp3?v=1796765866"
+    },
+    {
+     "q": 3,
+     "src": "assets/voz/63-3.mp3?v=1796765866"
+    }
+   ],
+   "thumb": "assets/ep/63-thumb.jpg?v=1796765890",
+   "photo": "assets/ep/63-guest.jpg?v=1796765891"
+  },
+  {
+   "n": 62,
+   "confirmed": true,
+   "published": true,
+   "guest": "Antonio Ventura",
+   "role": "Poeta italiano",
+   "title": "Italia parece una muñeca americana",
+   "quotes": [
+    "Yo me presento como soldador.",
+    "La verdad es un sentimiento. Es el sentimiento de la vida.",
+    "La pelea me hace sentir vivo.",
+    "Estamos peor que el medioevo todavía."
+   ],
+   "links": {
+    "youtube": "https://www.youtube.com/watch?v=cL6Lxh88mKo",
+    "spotify": ""
+   },
+   "voices": [
+    {
+     "q": 0,
+     "src": "assets/voz/62-0.mp3?v=1796765888"
+    },
+    {
+     "q": 1,
+     "src": "assets/voz/62-1.mp3?v=1796765219"
+    },
+    {
+     "q": 2,
+     "src": "assets/voz/62-2.mp3?v=1796765219"
+    },
+    {
+     "q": 3,
+     "src": "assets/voz/62-3.mp3?v=1796765220"
+    }
+   ],
+   "thumb": "assets/ep/62-thumb.jpg?v=1796765891",
+   "photo": "assets/ep/62-guest.jpg?v=1796765926"
+  },
+  {
    "n": 61,
    "confirmed": true,
    "published": true,
